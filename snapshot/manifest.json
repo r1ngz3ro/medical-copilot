@@ -1,0 +1,28 @@
+{
+  "built": "2026-12-12",
+  "embeddings": "ollama:bge-m3",
+  "index": {
+    "file": "chroma_bge-m3.tgz",
+    "chunks_per_corpus": {
+      "bdpm_demo": 78,
+      "bdpm_gener": 1700,
+      "posologie_demo": 10,
+      "recomedicales": 3709
+    }
+  },
+  "rcp": {
+    "file": "rcp_fr.json.gz",
+    "built": "2026-12-11",
+    "entries": 3854,
+    "by_origin": {
+      "ANSM": 2283,
+      "EMA": 1571
+    },
+    "sections": 26910
+  },
+  "sources": [
+    "RecoMédicales encyclopedia, CC BY-NC 4.0 (non-commercial use only)",
+    "ANSM — Base de Données Publique des Médicaments, Licence Ouverte / etalab-2.0",
+    "European Medicines Agency — product information (source acknowledged)"
+  ]
+}

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# venv
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Env
+.env
+
+# Data: indexes, downloaded BDPM/EMA files, full RCP dataset (rebuilt, see README)
+data/
+!data/.gitkeep
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal
+guidelinecopilot_interview_doc.docx
+
+# Tool caches
+.ruff_cache/

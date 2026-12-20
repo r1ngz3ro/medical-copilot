@@ -1,0 +1,20 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Bernard L., homme, 72 ans. Poids 78 kg.
+Antécédents : hypertension artérielle, insuffisance rénale chronique stade 3b
+(créatinine 160 µmol/L, DFG CKD-EPI 38 mL/min/1,73 m² il y a 2 mois). Ancien fumeur (30 PA, sevré depuis 10 ans).
+Pas d'allergie connue.
+Traitement habituel : amlodipine 5 mg 1/j, ramipril 5 mg 1/j.
+
+Motif de consultation : toux et fièvre depuis 3 jours.
+
+Histoire : toux productive, expectorations jaunâtres, fièvre 39 °C, frissons, douleur basithoracique droite.
+Pas de voyage, pas d'hospitalisation récente, pas d'antibiotique dans les 3 derniers mois.
+
+Examen : T 38,9 °C, FC 98/min, PA 132/78 mmHg, FR 22/min, SpO2 94 % en air ambiant.
+Conscient, orienté. Crépitants en base droite.
+Radiographie thoracique : opacité alvéolaire du lobe inférieur droit.
+CRP 145 mg/L.
+
+Question du médecin : pneumonie aiguë communautaire — prise en charge en ambulatoire possible ?
+Antibiothérapie et posologie adaptées à l'âge et à la fonction rénale.

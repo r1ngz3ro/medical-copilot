@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GenericAssist</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='10' width='26' height='12' rx='6' fill='%2314b8a6'/><path d='M9 10h7v12H9a6 6 0 0 1 0-12z' fill='%230f766e'/></svg>">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="name">GenericAssist</span>
+      <span class="tag" id="corpus-tag" hidden></span>
+    </div>
+    <nav class="modes" aria-label="Mode">
+      <a href="#chat" data-mode="chat">Questions médicaments</a>
+      <a href="#consultation" data-mode="consultation">Consultation</a>
+    </nav>
+    <button class="ghost" id="new-chat" type="button" title="Démarrer une nouvelle conversation">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+      Nouvelle conversation
+    </button>
+  </header>
+
+  <main id="scroller">
+    <section class="empty" id="empty">
+      <h1>Questions sur les médicaments courants</h1>
+      <p class="lede">
+        Posologie usuelle de l'adulte, princeps et génériques d'après la Base de
+        données publique des médicaments (ANSM).
+      </p>
+      <div class="examples" id="examples">
+        <button type="button">Quels sont les génériques du TAHOR 20 mg ?</button>
+        <button type="button">Quel est le princeps de l'ésoméprazole 40 mg ?</button>
+        <button type="button">Donne-moi le dosage approprié de l'amoxicilline pour un adulte de 20 ans</button>
+        <button type="button">Combien de Doliprane un adulte peut-il prendre par jour ?</button>
+      </div>
+      <p class="stats" id="stats"></p>
+    </section>
+
+    <ol class="thread" id="thread" aria-live="polite"></ol>
+  </main>
+
+  <footer class="composer-wrap">
+    <form class="composer" id="composer">
+      <textarea id="input" rows="1" placeholder="Posez une question sur un médicament, par ex. « posologie de l'ibuprofène » ou « génériques du Lyrica 75 mg »"
+                aria-label="Votre question" maxlength="4000"></textarea>
+      <button class="send" id="send" type="submit" aria-label="Envoyer">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+      </button>
+      <button class="stop" id="stop" type="button" aria-label="Arrêter" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="5.5" width="9" height="9" rx="1.5"/></svg>
+      </button>
+    </form>
+    <p class="disclaimer">Information uniquement, ne remplace pas un avis médical. Sources : groupes génériques de la BDPM (ANSM) ; fiches de posologie de démonstration (non validées cliniquement).</p>
+  </footer>
+
+  <main class="consult" id="consult-view" hidden>
+    <section class="folder-pane" aria-label="Dossier patient">
+      <div class="pane-head">
+        <h2>Dossier patient</h2>
+        <select id="demo-select" aria-label="Charger un patient de démonstration">
+          <option value="">Patient de démonstration…</option>
+        </select>
+      </div>
+      <textarea id="folder" spellcheck="false" maxlength="20000"
+                placeholder="Collez un dossier patient en texte libre : identité, antécédents, allergies, traitement en cours, motif de consultation, examen, résultats…"
+                aria-label="Dossier patient"></textarea>
+      <div class="folder-actions">
+        <span class="count" id="folder-count"></span>
+        <button class="ghost" id="folder-clear" type="button">Effacer</button>
+        <button class="primary" id="run" type="button" disabled>Lancer la consultation</button>
+        <button class="ghost" id="run-stop" type="button" hidden>Arrêter</button>
+      </div>
+      <p class="disclaimer left">Aide à la décision, à valider par le médecin prescripteur.
+        Les dossiers de démonstration sont fictifs. Recommandations : RecoMédicales (CC BY-NC 4.0).
+        Médicaments : RCP et groupes génériques de la BDPM (ANSM, Licence Ouverte) ; RCP de l'EMA pour les médicaments autorisés au niveau européen.</p>
+    </section>
+
+    <section class="result-pane" id="result" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="consult.js"></script>
+</body>
+</html>

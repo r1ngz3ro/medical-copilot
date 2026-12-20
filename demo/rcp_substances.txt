@@ -1,0 +1,48 @@
+# Substances for the demo RCP dataset (French, ANSM BDPM). One per line:
+#   substances | route | aliases (comma-separated) | CIS (optional, forces the medicine)
+# "substances" joins several active substances with " + ". The route is matched
+# against the BDPM routes (orale, nasale, inhalée, cutanée, sous-cutanée...).
+# Chosen from the demo patients and what the doctor step proposed for them.
+
+# pain, fever, inflammation
+paracétamol | orale
+ibuprofène | orale
+néfopam | orale
+acide acétylsalicylique | orale | aspirine, aspirine faible dose, kardégic | 64755969
+# antibiotics
+amoxicilline | orale
+amoxicilline + acide clavulanique | orale | amoxicilline/acide clavulanique, augmentin
+pristinamycine | orale
+cefpodoxime | orale | céfpodoxime
+clarithromycine | orale
+azithromycine | orale
+# cardiometabolic
+metformine | orale
+atorvastatine | orale
+dapagliflozine | orale
+sémaglutide | sous-cutanée
+ramipril | orale
+clopidogrel | orale
+# stomach and gut
+oméprazole | orale
+ésoméprazole | orale
+pantoprazole | orale
+rabéprazole | orale
+phloroglucinol | orale
+pinavérium | orale
+trimébutine | orale
+lopéramide | orale
+macrogol 4000 | orale | macrogol, polyéthylène glycol
+ispaghul | orale | psyllium
+métoclopramide | orale | | 63177843
+# allergy
+cétirizine | orale
+loratadine | orale
+desloratadine | orale
+béclométasone | nasale | béclométasone nasale
+mométasone | nasale | mométasone nasale
+# migraine
+sumatriptan | orale
+# thyroid, other current treatments of the demo patients
+lévothyroxine | orale | lévothyroxine sodique
+salbutamol | inhalée

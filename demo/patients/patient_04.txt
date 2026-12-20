@@ -1,0 +1,22 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Karim B., homme, 58 ans. Poids 96 kg, taille 1,75 m (IMC 31,3).
+Antécédents : surpoids depuis 20 ans, père diabétique. Pas d'antécédent cardiovasculaire.
+Pas d'allergie connue.
+Traitement habituel : aucun.
+Mode de vie : sédentaire, fumeur actif 10 cigarettes/j.
+
+Motif de consultation : résultats de bilan sanguin de routine.
+
+Résultats biologiques :
+- Glycémie à jeun : 1,42 g/L (contrôle à 1 semaine : 1,38 g/L)
+- HbA1c : 7,8 %
+- Cholestérol total 2,60 g/L, LDL-c 1,75 g/L, HDL-c 0,38 g/L, triglycérides 2,10 g/L
+- Créatinine 85 µmol/L, DFG 88 mL/min/1,73 m²
+- Rapport albuminurie/créatininurie : 45 mg/g
+- ASAT/ALAT normales
+
+Examen : PA 138/86 mmHg (moyenne de 3 mesures). Pas de plaie des pieds, monofilament normal.
+
+Question du médecin : diagnostic de diabète de type 2 ? Objectif d'HbA1c, traitement de première intention
+et posologie de départ. Faut-il une statine, et à quelle dose ?

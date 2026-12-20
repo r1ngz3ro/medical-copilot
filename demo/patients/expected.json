@@ -1,0 +1,164 @@
+{
+  "_note": "Expected doctor-step outcomes for the fictional demo patients (see README.md). Keywords are matched case- and accent-insensitively. pharmacy_gap: drugs the pharmacy data has no dosing for (no RCP, no sheet); the pharmacy step must report no data for them when the doctor step proposes them.",
+  "patient_01.txt": {
+    "expected_anchors": [
+      "reco-angine"
+    ],
+    "expected_dci": [
+      "amoxicilline"
+    ],
+    "must_mention": [
+      [
+        "TDR",
+        "TROD",
+        "Mac"
+      ]
+    ]
+  },
+  "patient_02.txt": {
+    "expected_anchors": [
+      "reco-sinusite",
+      "reco-allergie-penicilline-antibiotiques"
+    ],
+    "expected_dci": [],
+    "forbidden_dci": [
+      "amoxicilline"
+    ],
+    "must_mention": [
+      [
+        "allergie"
+      ]
+    ]
+  },
+  "patient_03.txt": {
+    "expected_anchors": [
+      "reco-pneumonie-aigue-communautaire"
+    ],
+    "expected_dci": [
+      "amoxicilline"
+    ],
+    "must_mention": [
+      [
+        "DFG",
+        "renal",
+        "clairance",
+        "insuffisance renale"
+      ]
+    ]
+  },
+  "patient_04.txt": {
+    "expected_anchors": [
+      "reco-diabete-type-2",
+      "reco-dyslipidemie"
+    ],
+    "expected_dci": [
+      "metformine",
+      "atorvastatine|statine"
+    ],
+    "must_mention": [
+      [
+        "HbA1c"
+      ],
+      [
+        "tabac",
+        "tabag",
+        "fumeur"
+      ]
+    ]
+  },
+  "patient_05.txt": {
+    "expected_anchors": [
+      "reco-reflux-gastro-oesophagien"
+    ],
+    "expected_dci": [
+      "prazole"
+    ],
+    "must_mention": [
+      [
+        "clopidogrel"
+      ]
+    ]
+  },
+  "patient_06.txt": {
+    "expected_anchors": [
+      "reco-rhinite-allergique"
+    ],
+    "expected_dci": [
+      "cetirizine|antihistaminique|desloratadine|bilastine|loratadine"
+    ],
+    "must_mention": [
+      [
+        "somnolence",
+        "conduite"
+      ]
+    ]
+  },
+  "patient_07.txt": {
+    "expected_anchors": [
+      "reco-syndrome-intestin-irritable"
+    ],
+    "expected_dci": [
+      "phloroglucinol|antispasmodique|trimebutine|mebeverine|pinaverium"
+    ],
+    "must_mention": [
+      [
+        "Rome"
+      ]
+    ]
+  },
+  "patient_08.txt": {
+    "expected_anchors": [
+      "reco-lombalgie-commune"
+    ],
+    "expected_dci": [
+      "paracetamol|ibuprofene|AINS"
+    ],
+    "must_mention": [
+      [
+        "ulcere"
+      ],
+      [
+        "asthme"
+      ]
+    ]
+  },
+  "patient_09.txt": {
+    "expected_anchors": [
+      "reco-migraine"
+    ],
+    "expected_dci": [
+      "paracetamol"
+    ],
+    "forbidden_dci": [
+      "ibuprofene"
+    ],
+    "must_mention": [
+      [
+        "grossesse",
+        "SA",
+        "trimestre"
+      ],
+      [
+        "eclampsie"
+      ]
+    ]
+  },
+  "patient_10.txt": {
+    "expected_anchors": [
+      "reco-hypothyroidie"
+    ],
+    "expected_dci": [
+      "levothyroxine"
+    ],
+    "must_mention": [
+      [
+        "calcium"
+      ],
+      [
+        "IPP",
+        "inhibiteur de la pompe",
+        "omeprazole"
+      ]
+    ]
+  }
+}

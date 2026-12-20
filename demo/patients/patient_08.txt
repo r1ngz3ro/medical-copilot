@@ -1,0 +1,21 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Julien P., homme, 41 ans. Poids 85 kg.
+Antécédents : ulcère gastrique à Helicobacter pylori il y a 3 ans, traité et éradiqué.
+Asthme léger. Pas d'allergie médicamenteuse connue.
+Traitement habituel : salbutamol inhalé à la demande.
+Profession : magasinier (port de charges).
+
+Motif de consultation : douleur du bas du dos depuis 2 jours.
+
+Histoire : douleur lombaire basse brutale en soulevant un carton, sans irradiation dans les jambes.
+Douleur mécanique, calmée par le repos. EVA 7/10.
+Pas de fièvre, pas de trouble urinaire ni de l'érection, pas d'anesthésie en selle, pas de perte de poids,
+pas d'antécédent de cancer, pas de traumatisme violent.
+
+Examen : contracture paravertébrale lombaire, distance doigts-sol 40 cm. Lasègue négatif bilatéral.
+Examen neurologique des membres inférieurs normal.
+
+Question du médecin : lombalgie commune aiguë sans drapeau rouge ? Imagerie nécessaire ?
+Traitement antalgique adapté compte tenu de l'antécédent d'ulcère et de l'asthme (AINS possibles ?),
+posologie, durée d'arrêt de travail.

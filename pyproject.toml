@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guidelinecopilot"
+version = "0.2.0"
+description = "Aide à la décision pour médecins généralistes : recommandations RecoMédicales + RCP ANSM/EMA"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic",
+  "python-dotenv",
+  "openai",
+  "httpx",
+  "chromadb",
+  "rank-bm25",
+  "sentence-transformers",
+  "pypdf",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "pre-commit"]
+# scrape/build_recomedicales.py only
+scrape = ["beautifulsoup4"]
+
+[tool.setuptools]
+packages = { find = { include = ["apps*", "core*"] } }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+
+[tool.ruff.lint]
+# Pinned explicitly because "ruff" is an unpinned dev dependency — a fresh
+# CI install grabs whatever version is current, and ruff has expanded its
+# default rule selection over time. Without this, CI's lint step silently
+# starts checking new rule categories (e.g. flake8-bugbear, pyupgrade,
+# flake8-datetimez) whenever a new ruff release ships, which can fail CI
+# on code that hasn't changed. E4/E7/E9/F is ruff's traditional
+# conservative default (pycodestyle errors + pyflakes) and matches what
+# this project's CI was implicitly relying on before this pin was added.
+# Expand deliberately, not by accident of a `pip install` timing.
+select = ["E4", "E7", "E9", "F"]

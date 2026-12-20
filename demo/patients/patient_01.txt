@@ -1,0 +1,19 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Lucas M., homme, 20 ans. Poids 72 kg, taille 1,80 m.
+Antécédents : aucun. Pas d'allergie médicamenteuse connue.
+Traitement habituel : aucun.
+Mode de vie : étudiant, non fumeur.
+
+Motif de consultation : mal de gorge depuis 2 jours.
+
+Histoire : odynophagie intense, fièvre à 38,9 °C depuis hier soir. Pas de toux, pas de rhinorrhée.
+A pris 1 g de paracétamol ce matin.
+
+Examen : T 38,7 °C. Amygdales augmentées de volume, érythémateuses, avec exsudat blanchâtre bilatéral.
+Adénopathies cervicales antérieures sensibles. Pas de trismus, pas de bombement du voile.
+Auscultation pulmonaire normale.
+Score de Mac-Isaac : 4 (fièvre > 38 °C, absence de toux, adénopathies, exsudat ; âge 15-44 ans).
+TROD streptocoque A réalisé au cabinet : POSITIF.
+
+Question du médecin : conduite à tenir et traitement adapté (antibiotique, posologie, durée, antalgique).

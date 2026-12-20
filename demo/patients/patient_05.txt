@@ -1,0 +1,16 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Martine G., femme, 66 ans. Poids 70 kg.
+Antécédents : syndrome coronarien aigu avec pose de stent actif il y a 4 mois. Dyslipidémie.
+Pas d'allergie connue.
+Traitement habituel : aspirine 75 mg 1/j, clopidogrel 75 mg 1/j (bithérapie antiplaquettaire),
+atorvastatine 80 mg 1/j, bisoprolol 2,5 mg 1/j.
+
+Motif de consultation : brûlures remontant derrière le sternum depuis 6 semaines.
+
+Histoire : pyrosis et régurgitations acides après les repas et en position allongée, 4 à 5 fois par semaine.
+Pas de dysphagie, pas d'amaigrissement, pas d'anémie, pas de vomissement, pas de méléna.
+Douleur non liée à l'effort, ECG de contrôle inchangé par rapport au précédent.
+
+Question du médecin : reflux gastro-œsophagien — faut-il une endoscopie ? Quel inhibiteur de la pompe
+à protons choisir chez une patiente sous clopidogrel et bithérapie antiplaquettaire, et à quelle dose ?

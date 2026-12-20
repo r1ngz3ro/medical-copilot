@@ -1,0 +1,42 @@
+# docker compose up --build   (or podman compose)
+# The app ships its data (snapshot/): no ingestion. The only first-run wait is
+# Ollama pulling the bge-m3 embedding model (~1.2 GB, once, kept in a volume).
+# Chat needs a provider key in .env (see .env.example), e.g. OPENCODE_API_KEY.
+services:
+  ollama:
+    image: docker.io/ollama/ollama:latest
+    volumes:
+      - ollama:/root/.ollama
+    restart: unless-stopped
+
+  ollama-pull:
+    image: docker.io/ollama/ollama:latest
+    depends_on:
+      - ollama
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["/bin/sh", "-c", "until ollama pull bge-m3; do sleep 2; done"]
+    restart: "no"
+
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: data
+      # Queries must be embedded with the model the shipped index was built with.
+      EMBED_PROVIDER: ollama
+      OLLAMA_EMBED_MODEL: bge-m3
+      OLLAMA_BASE_URL: http://ollama:11434/v1
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+    volumes:
+      # The shipped index is unpacked here on first use and kept on the host.
+      - ./data:/app/data
+    restart: unless-stopped
+
+volumes:
+  ollama:

@@ -1,0 +1,22 @@
+DOSSIER PATIENT — FICTIF, DÉMONSTRATION UNIQUEMENT
+
+Identité : Nathalie V., femme, 52 ans. Poids 74 kg.
+Antécédents : ménopause depuis 2 ans. Reflux gastro-œsophagien.
+Pas d'allergie connue. Pas d'antécédent cardiaque.
+Traitement habituel : oméprazole 20 mg 1/j depuis 3 ans, carbonate de calcium 1 g/j.
+
+Motif de consultation : fatigue et prise de poids depuis 6 mois.
+
+Histoire : asthénie, frilosité, constipation, peau sèche, prise de 4 kg sans changement alimentaire.
+Pas de palpitations, pas de douleur thoracique.
+
+Examen : FC 58/min, PA 128/80 mmHg. Pas de goitre palpable.
+
+Résultats biologiques :
+- TSH : 12,4 mUI/L (contrôle à 6 semaines : 11,8 mUI/L)
+- T4 libre : 8 pmol/L (normale 10 à 22)
+- Anticorps anti-TPO : positifs (450 UI/mL)
+- Bilan lipidique : LDL-c 1,62 g/L
+
+Question du médecin : hypothyroïdie avérée (Hashimoto) ? Dose de départ de lévothyroxine,
+modalités de prise (interaction avec le calcium et l'oméprazole), surveillance de la TSH.
